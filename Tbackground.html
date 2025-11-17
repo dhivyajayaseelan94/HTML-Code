@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+       
+    
+    <style>
+        body{
+             background-image:url('a.jpg');
+             background-position: 250% ;
+             background-position-x:right;
+             background-repeat: no-repeat;
+             background-attachment: scroll;
+
+        }
+        
+
+        h1{
+        
+           border-bottom: double blue;
+           border-top: double red;
+           border-right: dotted goldenrod;
+           border-left: dotted blueviolet;
+           font-style: italic;
+           color: chartreuse;
+           font-size: 150%;
+           
+        }
+        h1::after{
+            content: "A";
+            color: blue;
+        }
+        h2{
+            border-top: dashed blueviolet;
+            border-bottom: groove blue;
+            border-left: double goldenrod;
+            border-right: dotted red;
+            font-size: 250%;
+            font-style:normal;
+            color: crimson;
+
+        }
+        h2::after{
+           content: "A";
+           color: rgb(79, 42, 165);
+        }
+        P{
+            font-size:300%;
+            font-style: initial;
+            color: blue;
+            border-top: ridge red;
+            border-bottom: dashed blueviolet;
+            border-bottom-left-radius: double yellow;
+            border-right:groove orangered ;
+            
+
+        }
+        p::first-letter{
+            color: rgb(42, 42, 165);
+        }
+        p::selection{
+            color: orangered;
+        }
+        p::after{
+            content:"i love u my son" ;
+            color: brown;
+        }
+        p::before{
+            content: "Master";
+            font-style: italic;
+            font-size: 150%;
+            color: chartreuse;
+            
+        }
+        
+        
+     
+    </style>
+</head>
+<body>
+    <h1>JAYASEELAN</h1>
+    <h2>Kamalam</h2>
+    <p>Dhiyaash Varman<span style="color: aqua; background-color: red;">R D</span></p>
+    <table>
+        <rowspan>
+    <dl>
+        <dh>FAMILY</dh>
+        <dd>h</dd>
+        <dd>j</dd>
+        <dd>k</dd>
+        <dd>m</dd>
+        <dd>l</dd>
+    </dl>
+    </rowspan>
+    </table>
+    
+    
+</body>
+</html>
